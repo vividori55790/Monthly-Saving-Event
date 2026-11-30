@@ -42,39 +42,6 @@
    "lookup_done": true
   },
   {
-   "brand_group": "이마트24",
-   "rate": 30.0,
-   "kind": "할인",
-   "title": "이마트24, 편의점서 틴트 고르고 옷도 산다…11월 한 달 30% 할인",
-   "cap": "",
-   "period": "11월 한 달",
-   "ends": "2026-11-30",
-   "tokens": [
-    "고르고",
-    "산다",
-    "옷도",
-    "이마트24",
-    "틴트",
-    "편의점서"
-   ],
-   "sources": [
-    {
-     "name": "키즈맘",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WanZpR1dZZldkWF9Hbmt1bFJOM1NRTk1EMXdyUWJybzM3Z3NlYTJYamNwbURvSUhrUVhZaFhzbVhlZ081VC1kLU13bU9WUC1iSC1LWGVaT2VyMHd2dXJsN1RQODdTUDM4?oc=5",
-     "direct": false
-    },
-    {
-     "name": "이코노미톡뉴스",
-     "url": "https://www.economytalk.kr/news/articleView.html?idxno=424980",
-     "direct": true
-    }
-   ],
-   "first_seen": "2026-11-03",
-   "sent_on": "",
-   "published": "2026-10-29T01:46:20+00:00",
-   "lookup_done": true
-  },
-  {
    "brand_group": "CU",
    "rate": 50.0,
    "kind": "할인",
@@ -220,98 +187,6 @@
   },
   {
    "brand_group": "네이버페이",
-   "rate": 50.0,
-   "kind": "할인",
-   "title": "[던킨도너츠] 네이버페이 결제시 두바이 도넛 4종 50% 할인 (11/9~30)",
-   "cap": "1만원",
-   "period": "11/9~30",
-   "ends": "2026-11-30",
-   "tokens": [
-    "4종",
-    "던킨도너츠",
-    "도넛",
-    "두바이"
-   ],
-   "sources": [
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/108844",
-     "direct": true
-    },
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/109239",
-     "direct": true
-    },
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/109440",
-     "direct": true
-    }
-   ],
-   "first_seen": "2026-11-09",
-   "sent_on": "",
-   "published": "2026-11-09T00:26:48+09:00",
-   "lookup_done": false
-  },
-  {
-   "brand_group": "네이버페이",
-   "rate": 50.0,
-   "kind": "할인",
-   "title": "이번주 금요일 뚜레쥬르 네이버페이 50% 할인",
-   "cap": "",
-   "period": "11/16~30",
-   "ends": "2026-11-30",
-   "tokens": [
-    "5천원",
-    "금요일",
-    "더벤티",
-    "뚜레쥬르",
-    "빽다방",
-    "설빙",
-    "이번주",
-    "이상",
-    "페이백"
-   ],
-   "sources": [
-    {
-     "name": "뽐뿌 재테크포럼",
-     "url": "http://www.ppomppu.co.kr/zboard/view.php?id=money&no=549564",
-     "direct": true
-    },
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/108970",
-     "direct": true
-    },
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/109045",
-     "direct": true
-    },
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/109337",
-     "direct": true
-    },
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/109362",
-     "direct": true
-    },
-    {
-     "name": "뽐뿌 재테크포럼",
-     "url": "http://www.ppomppu.co.kr/zboard/view.php?id=money&no=549989",
-     "direct": true
-    }
-   ],
-   "first_seen": "2026-11-10",
-   "sent_on": "",
-   "published": "2026-11-10T07:19:18+00:00",
-   "lookup_done": false
-  },
-  {
-   "brand_group": "네이버페이",
    "rate": 40.0,
    "kind": "할인",
    "title": "[던킨도너츠] 네이버페이로 12000원 결제시 4800원 할인 외 (11/14)",
@@ -428,12 +303,43 @@
    "sent_on": "",
    "published": "2026-11-30T14:26:58+09:00",
    "lookup_done": false
+  },
+  {
+   "brand_group": "CU",
+   "rate": 72.0,
+   "kind": "할인",
+   "title": "CU, 12월 한 달간 와인 270여 종 최대 72% 할인 프로모션 진행",
+   "cap": "",
+   "period": "12월 한 달",
+   "ends": "2026-12-31",
+   "tokens": [
+    "270여",
+    "cu",
+    "달간",
+    "와인"
+   ],
+   "sources": [
+    {
+     "name": "팝콘뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTHF0ZkE0MUtKZS1vZF9DM2ViRV96aTQzVVMybU9WbXpvWUNTLVRwazZTZXFHNjVQSGRtRjZVMl9vR0k5b0Q1eVpMNl80VFA2QW96cHNzTkUtUlNDQm5Qb2x0OWlFWmNrZDNhWGRad1B6Z9IBckFVX3lxTE5GTHF0ZkE0MUtKZS1vZF9DM2ViRV96aTQzVVMybU9WbXpvWUNTLVRwazZTZXFHNjVQSGRtRjZVMl9vR0k5b0Q1eVpMNl80VFA2QW96cHNzTkUtUlNDQm5Qb2x0OWlFWmNrZDNhWGRad1B6Zw?oc=5",
+     "direct": false
+    },
+    {
+     "name": "팝콘뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZnVNSmZSWGs0MWlOSkcyZHhGbm4yc3dvVmxQMHFKbFB6bzl6VllMZUNUaVVnR3YtakJLVHI5UXBJTHNwUnVyQkRZSVhGSjBvTnZkRWZ4bExKR1BUR2tvVThnQmg1WDdQRzFPZ3p30gFyQVVfeXFMTkZMcXRmQTQxS0plLW9kX0MzZWJFX3ppNDNVUzJtT1Ztem9ZQ1MtVHBrNlNlcUc2NVBIZG1GNlUyX29HSTlvRDV5Wkw2XzRUUDZBb3pwc3NORS1SU0NCblBvbHQ5aUVaY2tkM2FYZFp3UHpn?oc=5",
+     "direct": false
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "sent_on": "",
+   "published": "2026-11-30T22:18:57+00:00",
+   "lookup_done": true
   }
  ],
  "last_period": "",
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-11-30T19:15:38.429616+09:00",
+ "last_news_at": "2026-12-01T08:26:14.967653+09:00",
  "llm_checked": []
 }
