@@ -314,9 +314,20 @@
    "ends": "2026-12-31",
    "tokens": [
     "270여",
+    "270여종",
+    "270종",
     "cu",
+    "가격",
     "달간",
-    "와인"
+    "실화",
+    "연다",
+    "연말",
+    "와인",
+    "잡는다",
+    "축제",
+    "페스티벌",
+    "홈파티",
+    "홈파티족"
    ],
    "sources": [
     {
@@ -328,18 +339,97 @@
      "name": "팝콘뉴스",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZnVNSmZSWGs0MWlOSkcyZHhGbm4yc3dvVmxQMHFKbFB6bzl6VllMZUNUaVVnR3YtakJLVHI5UXBJTHNwUnVyQkRZSVhGSjBvTnZkRWZ4bExKR1BUR2tvVThnQmg1WDdQRzFPZ3p30gFyQVVfeXFMTkZMcXRmQTQxS0plLW9kX0MzZWJFX3ppNDNVUzJtT1Ztem9ZQ1MtVHBrNlNlcUc2NVBIZG1GNlUyX29HSTlvRDV5Wkw2XzRUUDZBb3pwc3NORS1SU0NCblBvbHQ5aUVaY2tkM2FYZFp3UHpn?oc=5",
      "direct": false
+    },
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/industry/distribution/6371245",
+     "direct": true
+    },
+    {
+     "name": "포인트경제",
+     "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88675",
+     "direct": true
+    },
+    {
+     "name": "newswhoplus",
+     "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75851",
+     "direct": true
+    },
+    {
+     "name": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFclktQ2c5anQwSnVpaHdTVTBTbUJjbGIxUEhaV1A4TndfOVpLMkFDZXkza1ZUU2JXOXcyZzVINzkxZmRCVjFnLV9NUHlPR1RVMXEyQWhlQ0JoRzQ3WXdN?oc=5",
+     "direct": false
+    },
+    {
+     "name": "월요신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RQnFRcFJGZ3hFbEZRUzhHTERPQXpvZzdqQXZpZXJMRGtzVWJQNXhrdGFza1hhQm9HMXAzM09xVkNnVlp4M2ZOSlprWDdCdkpiRF9sRlRSSkpxbmo4WU5qLWdtVTNiVmRSS2c?oc=5",
+     "direct": false
+    },
+    {
+     "name": "캠페인 인사이트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53a0lIcGtudXJBX1N3bi1KMkdFcEgzcUFSYy1FQ0Fja1F0ckVzX3RCbTZQRXlMTzNtd1BGcmQycjlaVlVFM0pLb0ZFejZxZlJFajQ3a0NUV1B0b2ZDdnBsS3ZVOGlKTFdRdjhfNGNIVXhWeldW?oc=5",
+     "direct": false
+    },
+    {
+     "name": "뉴스후플러스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKSkt0ZXNNNVFrZW9UOWRvRHJ2UWpQV2FTTEtKZWc0WjJEdTFSa253Tjg3NmJ6VFhfTmY2dUhUTTc3NGNNS1AzNmhiaHBJb3huQnJtaVpvdzl4bURQcjg2RENublktUXdtWV9Bd09R?oc=5",
+     "direct": false
+    },
+    {
+     "name": "쿡앤셰프",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zWHh6VmE3M2h5TmpPaGlCNHYyVGZkMGVMSXM1ZjN2eFg5cWROdWhnVFlmNExXaDdualpYdG9PN29GaEV5a0VsVENoZGZILTRaVXN5SlNaWDJ6LVdPS3JINnJR0gFaQVVfeXFMUGo3TjB3UHZNQVB6YVZMQWhDTlhCS3JPaFBLOHNuYkRqWHNIY2JqQXFSaVFQMFNieXBuRWNrNG44aDhhbUE0WXJFY3M4THV3T2twVy1RLWF1ZFN3?oc=5",
+     "direct": false
+    },
+    {
+     "name": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxM3NFSWw4eWkzVHFjbWQ1V29vdFZsOWM2aTQ1bXVjVTl4czFqeEpzNXVjaE1SM1JTcEtkODhHVERrM3BzTDZ5OVppZTBnRlRvenlQT3dFQ3BOV1dmdVh2MjZSa0ZDcWo5ZXfSAW5BVV95cUxQVHdnRS1DU2w1dVZicmNuNnhrS1RjTlBuTmMxWEtRQ2pWUDZ1WG9vMGFJcUpLNWlPSEZBalhNT3JOczllWUYyaTNHQ2FFbkRJV3RPcFNtR0VCMGtVeEdlX0ZEeDNWdzBUdEpsUVlRQQ?oc=5",
+     "direct": false
+    },
+    {
+     "name": "퍼블릭뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSWGxuc1NZVFVfM3h4ZlZfa3hiQ05SQ2pLZjYyVXZPT3R1N09sQnVnUXAwelBLN1lVQlZOVzZNUXdBX3B5RmYyOXpyX2tFQnUwNUlXT2drS0QtM2MxeWNCeVJuejlrN0N5ZTJB?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-01",
    "sent_on": "",
    "published": "2026-11-30T22:18:57+00:00",
    "lookup_done": true
+  },
+  {
+   "brand_group": "편의점",
+   "rate": 38.0,
+   "kind": "할인",
+   "title": "\"홈파티 준비 편의점에서\"…연말 앞두고 맥주·와인 할인 행사",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "맥주",
+    "앞두고",
+    "연말",
+    "와인",
+    "준비",
+    "편의점에서",
+    "홈파티"
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261201033900030",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "sent_on": "",
+   "published": "2026-12-01T01:38:00+00:00",
+   "lookup_done": false
   }
  ],
  "last_period": "",
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-01T08:26:14.967653+09:00",
+ "last_news_at": "2026-12-01T20:59:51.965773+09:00",
  "llm_checked": []
 }
