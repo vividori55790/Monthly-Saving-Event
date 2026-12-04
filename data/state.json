@@ -292,29 +292,6 @@
    "lookup_done": false
   },
   {
-   "brand_group": "네이버페이",
-   "rate": 50.0,
-   "kind": "할인",
-   "title": "[쉐이크쉑] 네이버페이 결제시 50% 할인 (12/1~4)",
-   "cap": "",
-   "period": "12/1~4",
-   "ends": "2026-12-04",
-   "tokens": [
-    "쉐이크쉑"
-   ],
-   "sources": [
-    {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/109480",
-     "direct": true
-    }
-   ],
-   "first_seen": "2026-11-30",
-   "sent_on": "",
-   "published": "2026-11-30T14:26:58+09:00",
-   "lookup_done": false
-  },
-  {
    "brand_group": "CU",
    "rate": 72.0,
    "kind": "할인",
@@ -464,9 +441,15 @@
   }
  ],
  "last_period": "",
- "failing_since": {},
- "last_try": {},
+ "failing_since": {
+  "Google 뉴스": "2026-12-05T02:01:45.959610+09:00",
+  "루리웹 핫딜": "2026-12-05T02:01:45.959610+09:00"
+ },
+ "last_try": {
+  "Google 뉴스": "2026-12-05T02:01:45.959610+09:00",
+  "루리웹 핫딜": "2026-12-05T02:01:45.959610+09:00"
+ },
  "alerted_on": "",
- "last_news_at": "2026-12-04T17:14:15.833744+09:00",
+ "last_news_at": "2026-12-05T02:01:45.959610+09:00",
  "llm_checked": []
 }
