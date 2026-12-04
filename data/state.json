@@ -88,9 +88,14 @@
     "매출",
     "반값",
     "빼빼로데이",
+    "연말",
     "연중",
     "온다",
-    "최고"
+    "와인",
+    "잡는다",
+    "최고",
+    "케이크",
+    "특수"
    ],
    "sources": [
     {
@@ -102,6 +107,11 @@
      "name": "아시아경제 on MSN",
      "url": "https://www.msn.com/ko-kr/news/other/%EC%97%B0%EC%A4%91-%EC%B5%9C%EA%B3%A0-%EB%A7%A4%EC%B6%9C-%EC%98%A8%EB%8B%A4-gs25-%EB%B9%BC%EB%B9%BC%EB%A1%9C%EB%8D%B0%EC%9D%B4-%EB%A7%9E%EC%95%84-%EB%B0%98%EA%B0%92-%ED%95%A0%EC%9D%B8-%ED%96%89%EC%82%AC/ar-AA2gy8VG",
      "direct": true
+    },
+    {
+     "name": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0TTJtNzlFcFJWRERzTkc1QVlYMlFzaTVxUzNYNjktblB3SEFTY3o5UDNLQ19ZNElpSUFRUXVZeldoMXFtT1BGOWU5UEtFZnBoWHpKSkRjVWEzZDV1V2pETHc1Rkk?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-11-03",
@@ -424,12 +434,39 @@
    "sent_on": "",
    "published": "2026-12-01T01:38:00+00:00",
    "lookup_done": false
+  },
+  {
+   "brand_group": "GS25",
+   "rate": 177.5,
+   "kind": "할인",
+   "title": "GS25, 12월 케이크 매출 177.5%·와인 80.3% 급증, 최대 50% 할인",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "gs25",
+    "급증",
+    "매출",
+    "와인",
+    "케이크"
+   ],
+   "sources": [
+    {
+     "name": "스페셜타임스",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493869",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "sent_on": "",
+   "published": "2026-12-03T12:10:00+00:00",
+   "lookup_done": false
   }
  ],
  "last_period": "",
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-03T21:54:09.534391+09:00",
+ "last_news_at": "2026-12-04T17:14:15.833744+09:00",
  "llm_checked": []
 }
