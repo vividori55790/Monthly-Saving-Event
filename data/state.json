@@ -376,6 +376,11 @@
      "name": "퍼블릭뉴스통신",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSWGxuc1NZVFVfM3h4ZlZfa3hiQ05SQ2pLZjYyVXZPT3R1N09sQnVnUXAwelBLN1lVQlZOVzZNUXdBX3B5RmYyOXpyX2tFQnUwNUlXT2drS0QtM2MxeWNCeVJuejlrN0N5ZTJB?oc=5",
      "direct": false
+    },
+    {
+     "name": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qNGJyYk56R1V0TW5vQmp4SEdfN1pONlpoUW9tRHlxUXRkOE44dDh6Rl8yRm02dl9JalZUbF9rWFVjMUJ2cm1Ka1BMNnJqUUtoVHYzRWcxemRNSWtuWG9FTThpU2NMQQ?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-01",
@@ -442,14 +447,12 @@
  ],
  "last_period": "",
  "failing_since": {
-  "Google 뉴스": "2026-12-05T02:01:45.959610+09:00",
   "루리웹 핫딜": "2026-12-05T02:01:45.959610+09:00"
  },
  "last_try": {
-  "Google 뉴스": "2026-12-05T02:01:45.959610+09:00",
-  "루리웹 핫딜": "2026-12-05T02:01:45.959610+09:00"
+  "루리웹 핫딜": "2026-12-05T08:47:26.073099+09:00"
  },
  "alerted_on": "",
- "last_news_at": "2026-12-05T02:01:45.959610+09:00",
+ "last_news_at": "2026-12-05T08:47:26.073099+09:00",
  "llm_checked": []
 }
