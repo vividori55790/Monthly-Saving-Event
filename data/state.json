@@ -443,12 +443,43 @@
    "sent_on": "",
    "published": "2026-12-03T12:10:00+00:00",
    "lookup_done": false
+  },
+  {
+   "brand_group": "이마트24",
+   "rate": 53.0,
+   "kind": "할인",
+   "title": "이마트24, 12월 위스키·와인·맥주 할인…최대 53% 혜택",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "맥주",
+    "와인",
+    "위스키",
+    "이마트24"
+   ],
+   "sources": [
+    {
+     "name": "뉴시니어",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwNGpfMkVCOG1UazZJTmh5RE5hc2pWTzRXMV9qR29tZUNub2E4OE1QWmd3dkhVMngyZ3B0SFo5cGlnazdCRXdxRjZPNHhGdkFpZk9oNDVscUZjT2NlWXdiTzFxVQ?oc=5",
+     "direct": false
+    },
+    {
+     "name": "nsenior",
+     "url": "https://www.nsenior.co.kr/news/article.html?no=139472",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "sent_on": "",
+   "published": "2026-12-08T01:28:07+00:00",
+   "lookup_done": true
   }
  ],
  "last_period": "",
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-08T09:47:35.379487+09:00",
+ "last_news_at": "2026-12-08T20:38:41.134102+09:00",
  "llm_checked": []
 }
