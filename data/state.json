@@ -477,9 +477,13 @@
   }
  ],
  "last_period": "",
- "failing_since": {},
- "last_try": {},
+ "failing_since": {
+  "Google 뉴스": "2026-12-09T16:10:06.829369+09:00"
+ },
+ "last_try": {
+  "Google 뉴스": "2026-12-09T16:10:06.829369+09:00"
+ },
  "alerted_on": "",
- "last_news_at": "2026-12-09T07:38:15.464230+09:00",
+ "last_news_at": "2026-12-09T16:10:06.829369+09:00",
  "llm_checked": []
 }
