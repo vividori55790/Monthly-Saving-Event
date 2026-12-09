@@ -454,9 +454,14 @@
    "ends": "",
    "tokens": [
     "맥주",
+    "수요",
+    "연말",
     "와인",
     "위스키",
-    "이마트24"
+    "이마트24",
+    "잡는다",
+    "주류",
+    "프리미엄"
    ],
    "sources": [
     {
@@ -468,6 +473,11 @@
      "name": "nsenior",
      "url": "https://www.nsenior.co.kr/news/article.html?no=139472",
      "direct": true
+    },
+    {
+     "name": "소비자경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3cHpqNzVPZjF0c2h4Ul9hNXN5OXlURndpTGpnX2xJc0l0cVRrMldLM2xvWlFqWWF0MjZUdVpVT2xGaWZxcGlabEJzYzlnOVlfdUM2SzJaa056aVk3SFpGMXJwbDJ5ejZjREk4?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-08",
@@ -477,13 +487,9 @@
   }
  ],
  "last_period": "",
- "failing_since": {
-  "Google 뉴스": "2026-12-09T16:10:06.829369+09:00"
- },
- "last_try": {
-  "Google 뉴스": "2026-12-09T16:10:06.829369+09:00"
- },
+ "failing_since": {},
+ "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-09T16:10:06.829369+09:00",
+ "last_news_at": "2026-12-10T07:26:18.316972+09:00",
  "llm_checked": []
 }
