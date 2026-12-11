@@ -212,6 +212,11 @@
      "name": "루리웹 핫딜",
      "url": "https://bbs.ruliweb.com/market/board/1020/read/109018",
      "direct": true
+    },
+    {
+     "name": "루리웹 핫딜",
+     "url": "https://bbs.ruliweb.com/market/board/1020/read/109817",
+     "direct": true
     }
    ],
    "first_seen": "2026-11-14",
@@ -490,6 +495,6 @@
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-11T12:53:29.425564+09:00",
+ "last_news_at": "2026-12-12T05:28:18.728094+09:00",
  "llm_checked": []
 }
