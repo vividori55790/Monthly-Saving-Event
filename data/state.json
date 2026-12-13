@@ -489,12 +489,46 @@
    "sent_on": "",
    "published": "2026-12-08T01:28:07+00:00",
    "lookup_done": true
+  },
+  {
+   "brand_group": "편의점",
+   "rate": 50.0,
+   "kind": "할인",
+   "title": "반차 쓰고 오픈런 하던 그 디저트…반값에 편의점 뜬다",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "디저트",
+    "뜬다",
+    "반값에",
+    "반차",
+    "쓰고",
+    "오픈런",
+    "하던"
+   ],
+   "sources": [
+    {
+     "name": "한국경제TV",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kWE1JQzNyQWpnQTBzeUxtRzNESlJDZjFQR0p6MlZMWDNPeUU3ODBEVVhOTGU2LUJNaDlHQjJ2Yjd5S2VzUWJwNlQzS1hoNGlyY0dDRXhMVW5nRzhGaEhIUXBBamxaTnFRbVdDNU05LXhzeDBXT0M0?oc=5",
+     "direct": false
+    },
+    {
+     "name": "한국경제TV on MSN",
+     "url": "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EB%A0%88%EC%8B%9C%ED%94%BC/%EB%B0%98%EC%B0%A8-%EC%93%B0%EA%B3%A0-%EC%98%A4%ED%94%88%EB%9F%B0-%ED%95%98%EB%8D%98-%EA%B7%B8-%EB%94%94%EC%A0%80%ED%8A%B8-%EB%B0%98%EA%B0%92%EC%97%90-%ED%8E%B8%EC%9D%98%EC%A0%90-%EB%9C%AC%EB%8B%A4/ar-AA2jqVlq",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "sent_on": "",
+   "published": "2026-12-13T00:49:00+00:00",
+   "lookup_done": true
   }
  ],
  "last_period": "",
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-13T11:20:34.399683+09:00",
+ "last_news_at": "2026-12-14T01:25:46.226978+09:00",
  "llm_checked": []
 }
