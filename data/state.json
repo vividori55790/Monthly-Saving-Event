@@ -529,12 +529,107 @@
    "sent_on": "",
    "published": "2026-12-13T00:49:00+00:00",
    "lookup_done": true
+  },
+  {
+   "brand_group": "세븐일레븐",
+   "rate": 40.0,
+   "kind": "할인",
+   "title": "세븐일레븐, 와인·위스키 173종 최대 40% 할인…홈파티 수요 겨냥",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "173종",
+    "겨냥",
+    "럭셔리",
+    "샴페인",
+    "세븐일레븐",
+    "수요",
+    "스몰",
+    "역시",
+    "연말",
+    "연말엔",
+    "와인",
+    "위스키",
+    "주류도",
+    "한정판",
+    "홈파티"
+   ],
+   "sources": [
+    {
+     "name": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10cEhQTmd6OU9qSjBYa21LWE9PYVE2MXUwcTE4ZEExYlBmNUx5TVFjTnNZZWxJb09KSVBWSDBEdThXMEZFMVFPZmdjZDV3QQ?oc=5",
+     "direct": false
+    },
+    {
+     "name": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LX0JpUnJ0Zk1neWtVTV9DRnRfdVdmS3haTXoyX1AtaXEzRjM2UU50VXNORVZkam5tZVlyNFFIMlBDWjM0S3c1Zk9vY0JjSHFiS2c2dGFiY3UwVWpMZkoxZjloV0U?oc=5",
+     "direct": false
+    },
+    {
+     "name": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdHhhWjdJQmRtV3hGNl9HYTZzX1NzYmhSLU1Fd3hZRnJHVEp1a2dDZk5lUDJZek9DVHhYSWF6T2pYMVNiVHNocHlucjExUU5TWU9fYUJB?oc=5",
+     "direct": false
+    },
+    {
+     "name": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ga2swUzhWa2tlelBuZlQ2THp6aE1MNzZxNnltd19MaHJERXhPNy03VFg3YlBJZ2MtUkExbFhCT2I3Vl9sZkZ2Q1FTUFpSdDk3OHZCRkZXb2Z3Y0dfTjF2MVpQM1F3Vkt1NGlhc2NCLXFQQQ?oc=5",
+     "direct": false
+    },
+    {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261216000226",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "sent_on": "",
+   "published": "2026-12-16T00:38:33+00:00",
+   "lookup_done": true
+  },
+  {
+   "brand_group": "편의점",
+   "rate": 40.0,
+   "kind": "할인",
+   "title": "위스키 최대 40% 할인…연말 홈파티 수요 노린 편의점의 유혹",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "노린",
+    "수요",
+    "연말",
+    "위스키",
+    "유혹",
+    "편의점의",
+    "홈파티"
+   ],
+   "sources": [
+    {
+     "name": "헤럴드경제 미주판",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84SG1EdDN4NXJOTkpiQ2tkYnZzcW5OWndyeE9TUzNrMU9ZQ1FWamg2V3Q1VzZYSnJNNjZYcmg2S1ViYUpVRFN6bDhXR20yQl9nRDFHdVJLV1dZQQ?oc=5",
+     "direct": false
+    },
+    {
+     "name": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10971038",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "sent_on": "",
+   "published": "2026-12-15T10:49:00+00:00",
+   "lookup_done": true
   }
  ],
  "last_period": "",
- "failing_since": {},
- "last_try": {},
+ "failing_since": {
+  "Bing 뉴스": "2026-12-16T18:50:48.771979+09:00"
+ },
+ "last_try": {
+  "Bing 뉴스": "2026-12-16T18:50:48.771979+09:00"
+ },
  "alerted_on": "",
- "last_news_at": "2026-12-16T07:12:53.447339+09:00",
+ "last_news_at": "2026-12-16T18:50:48.771979+09:00",
  "llm_checked": []
 }
