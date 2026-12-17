@@ -655,6 +655,16 @@
      "name": "이뉴스코리아",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wSWRqeTZlQ2hIYV9FYWxNUUhFTXRhbkJZOWlQNXdVT2cydWUxSnVVSUY5cDBVS2FheWlDVmhMME9zcFBHcE1FejJUd2t3NFk?oc=5",
      "direct": false
+    },
+    {
+     "name": "헤럴드경제 미주판",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSE5sYW9rWDlreWZkelpmU3JiT19ZVzFsanNZMnFHQTdyc3dfUTlzejd4WFo0eWdaWEhkT0ZLYmJFTzNYVDNXRlhTVDJNSjAydkJzQ3U1Z054clFXdW9LXw?oc=5",
+     "direct": false
+    },
+    {
+     "name": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zNlZFYWtwMi1TZnJBY0VBYzdaLVQ4ckl0V1V0RW5ybXlHZnZYZnlzVEJQcFpRMUhUUXBOcGNueFk2RUoyUGxRY20tSmp1aWVHQ3lkYVFrNA?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-16",
@@ -703,6 +713,6 @@
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-17T16:17:39.975319+09:00",
+ "last_news_at": "2026-12-17T23:31:42.287588+09:00",
  "llm_checked": []
 }
