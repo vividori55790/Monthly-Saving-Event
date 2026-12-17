@@ -541,7 +541,10 @@
    "tokens": [
     "173종",
     "겨냥",
+    "낮춘다",
     "럭셔리",
+    "맞아",
+    "문턱",
     "샴페인",
     "세븐일레븐",
     "수요",
@@ -552,7 +555,9 @@
     "와인",
     "위스키",
     "적용",
+    "주류",
     "주류도",
+    "프리미엄",
     "한정판",
     "홈파티"
    ],
@@ -586,6 +591,11 @@
      "name": "재경일보",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qTU41MU9ZbXdRdVdocWhtcmd5U2diR2E0eFFQckpDZ1FDSlVBNkVCZUt3RXlwcFBLdVczREthcXVoQWQzWFBuUXYxZw?oc=5",
      "direct": false
+    },
+    {
+     "name": "소비자가 만드는 신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWml5RDUtNXNGOEd6S21Cem95b2RkcWE4Vk42bUM4cnBZRzc4bTREd3NuaG5UOEJSWmdKZHJVVjZTSlAwZElCZkQ1UHdmUFhfTHo4OXAwOWtWT0V0eFdkNTZFVW9kUGJWcVVJMDlUOUJyemM?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-16",
@@ -602,12 +612,22 @@
    "period": "",
    "ends": "",
    "tokens": [
+    "1만원대",
+    "vs",
+    "노리는",
     "노린",
+    "럭셔리",
+    "백화점",
     "수요",
+    "스몰",
     "연말",
+    "와인",
     "위스키",
     "유혹",
+    "치즈",
     "편의점의",
+    "플래터",
+    "한파",
     "홈파티"
    ],
    "sources": [
@@ -625,11 +645,57 @@
      "name": "헤럴드경제 미주판",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00dnFCMkhoanM4Ml9tejhLRm80R2Z4T3JkVmtIZGFWeHVPYWFzNi11c1ZJNGw0YU0tUXFFY2tjbFVaTHpjSGZxQXRwRmJHc1RiVl9pVDNjdnNiVTVCZGZvNA?oc=5",
      "direct": false
+    },
+    {
+     "name": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Sc01zcVc3NXpZYTVBTTAyanhlbFMxXzNybzl2N1ptWnk4V2hrTUJBNGlycmd1cDcyWGpRNV9YbDB6a1ZFVkNVVkNLc0J1blZOVE0yQ01R?oc=5",
+     "direct": false
+    },
+    {
+     "name": "이뉴스코리아",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wSWRqeTZlQ2hIYV9FYWxNUUhFTXRhbkJZOWlQNXdVT2cydWUxSnVVSUY5cDBVS2FheWlDVmhMME9zcFBHcE1FejJUd2t3NFk?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-16",
    "sent_on": "",
    "published": "2026-12-15T10:49:00+00:00",
+   "lookup_done": true
+  },
+  {
+   "brand_group": "네이버페이",
+   "rate": 100.0,
+   "kind": "적립",
+   "title": "연봉 동결·긴축 시대, '13월의 월급'은 내가 직접 만든다! 12월 31일 전 '고향사랑기부제 위기브' 100%·44% 환급 & 네이버페이 2만P 총정리",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "13월의",
+    "2만p",
+    "고향사랑기부제",
+    "긴축",
+    "내가",
+    "동결",
+    "만든다",
+    "시대",
+    "연봉",
+    "월급",
+    "위기브",
+    "직접",
+    "총정리",
+    "환급"
+   ],
+   "sources": [
+    {
+     "name": "고향사랑기부제 위기브",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LSG9PX1RqYWdZeHVhLTMzcXZ2M1BndHlPUkZnZUdOel9lU3FNcEtZalJJUVczcEdIN2xNOWJHVU9iUjBMZjhNemVvblJkTEVVVENybmpR?oc=5",
+     "direct": false
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "sent_on": "",
+   "published": "2026-12-17T03:05:33+00:00",
    "lookup_done": true
   }
  ],
@@ -637,6 +703,6 @@
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-17T04:46:49.549821+09:00",
+ "last_news_at": "2026-12-17T16:17:39.975319+09:00",
  "llm_checked": []
 }
