@@ -596,6 +596,11 @@
      "name": "소비자가 만드는 신문",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWml5RDUtNXNGOEd6S21Cem95b2RkcWE4Vk42bUM4cnBZRzc4bTREd3NuaG5UOEJSWmdKZHJVVjZTSlAwZElCZkQ1UHdmUFhfTHo4OXAwOWtWT0V0eFdkNTZFVW9kUGJWcVVJMDlUOUJyemM?oc=5",
      "direct": false
+    },
+    {
+     "name": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rd0Q2QjJPWV9HWmJkbHpwcjlvcHJiSzI2SFZKV0kydWp1X2hCTklHN1Z5d20wNE9mNnM0UnVyVlRoa0lVelIzMlFfcTFhWUZ1MGFOYjhRZ1BlRG5O?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-16",
@@ -714,10 +719,15 @@
    "kind": "할인",
    "title": "[배스킨라빈스]해피앱+네이버페이 결제 크리스마스 케이크 40%할인(~12/27)",
    "cap": "",
-   "period": "",
-   "ends": "",
+   "period": "12월 27일까지",
+   "ends": "2026-12-27",
    "tokens": [
+    "20여곳",
+    "n페이",
+    "맞아",
     "배스킨라빈스",
+    "연말",
+    "오프라인",
     "케이크",
     "크리스마스",
     "해피앱"
@@ -727,22 +737,83 @@
      "name": "루리웹 핫딜",
      "url": "https://bbs.ruliweb.com/market/board/1020/read/109965",
      "direct": true
+    },
+    {
+     "name": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03217686645679832",
+     "direct": true
+    },
+    {
+     "name": "이데일리 on MSN",
+     "url": "https://www.msn.com/ko-kr/news/news/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B5%9C%EB%8C%80-40-%ED%95%A0%EC%9D%B8-n%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%ED%98%9C%ED%83%9D/ar-AA2jPuIa",
+     "direct": true
+    },
+    {
+     "name": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBncEM4UUc3WE5hREh1dmZkVmRiODlFUm5VSENQRmR2N0dDTWNzdzZ0QlZnWjh3bXppSHA0cjVMOTNjYTd5ZUJHcEllUTBKNWN5TlBpenZleHMwbmp3MWk1N2l4THd4S3VwZVHSAW5BVV95cUxQeWJmUUIwQVVXbFhxWUNXczJXbmN6ckpkd2RzN2RPMDJya05TODRGRlh5YmtBQ09XMGNYZ0w1RDlIeld6dmZBYmUyLTVwdVRIQmNLNkxTeFBFR0FHT0ZGT0xxclJvbGkteUtTSEJ6Zw?oc=5",
+     "direct": false
+    },
+    {
+     "name": "포인트데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fYU1sUXhrbTd6LUlLX05QeW81NDg5ZUc4SmZaUVpIOWx2V1V0TFdJcDcxZ2Rjd1ZGNlNNZW5ET1JySmIyWGM1dm9nQ01nTUk0RUdVYWk1a0ZLamdNWDgtRTdlRVRMVEVBR2JfUlVzcFjSAXRBVV95cUxOX2dqV1FISjRmR2xSMTRGRXhocWlVcmo1OFpOXzJ0QWR4OUJpOTZ2Q0Y1VTc3TEctSE1hZlQzYngyeDUyaWM5WEZFaUxBMkFIMTluaG91MWNpT1k4bFluWkJZWm1EMklBQWdsM0JVaWtMQnVSdw?oc=5",
+     "direct": false
+    },
+    {
+     "name": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjhDb1pTdThXRVdfd0t5ejRFbmtOWGI3QTBYNXYtOE9kQ2RfWGdFbVFOa2NwcWdGMDRYUkRabWNBT01tOHdzT3R1WU1Ha3A5ZGo3TnNjdWlPZUs1Ym0xZTRuTjBCdU1IdzQ1bEtQSUVYUDhrODljbm5SVmxHSW1kbw?oc=5",
+     "direct": false
+    },
+    {
+     "name": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sQi1uc09vZ2JvWVhoMDRRVmUwWHlxUERnMG5iSXVLZlBUWmJjYlA1RWxENW5ZeUFsUUdVZDctdVRRQnVpcGZaeVRKVEo0dm5kdkVkemtFSUdERUktVXY1TDZZRUhpNXZxcWhZ0gFuQVVfeXFMUHliZlFCMEFVV2xYcVlDV3MyV25jenJKZHdkczdkTzAycmtOUzg0RkZYeWJrQUNPVzBjWGdMNUQ5SHpXenZmQWJlMi01cHVUSEJjSzZMU3hQRUdBR09GRk9McXJSb2xpLXlLU0hCemc?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-18",
    "sent_on": "",
    "published": "2026-12-18T00:21:04+09:00",
    "lookup_done": false
+  },
+  {
+   "brand_group": "네이버페이",
+   "rate": 50.0,
+   "kind": "적립",
+   "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인·50% 적립",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "맞아",
+    "연말",
+    "케이크"
+   ],
+   "sources": [
+    {
+     "name": "뉴스1 on MSN",
+     "url": "https://www.msn.com/ko-kr/news/other/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EB%A7%9E%EC%95%84-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B5%9C%EB%8C%80-40-%ED%95%A0%EC%9D%B8-50-%EC%A0%81%EB%A6%BD/ar-AA2jPdHi",
+     "direct": true
+    },
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/it-science/internet-platform/6391385",
+     "direct": true
+    },
+    {
+     "name": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZmotOERRX0R1MW1zT2NwZ3NaNmQxMDNQVlc1dW5FUW1EUjh3UmVoYXVwX3dUMXNPNjFyOFdXS3RqbUR6Y0RwWUIzQ2lxX29FWG1CdmdpLWpXaUJzNHNtWUN5NG5WUDNZ?oc=5",
+     "direct": false
+    }
+   ],
+   "first_seen": "2026-12-18",
+   "sent_on": "",
+   "published": "2026-12-17T18:13:58+00:00",
+   "lookup_done": false
   }
  ],
  "last_period": "",
- "failing_since": {
-  "Bing 뉴스": "2026-12-18T07:49:24.945415+09:00"
- },
- "last_try": {
-  "Bing 뉴스": "2026-12-18T07:49:24.945415+09:00"
- },
+ "failing_since": {},
+ "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-18T07:49:24.945415+09:00",
+ "last_news_at": "2026-12-18T16:45:14.171982+09:00",
  "llm_checked": []
 }
