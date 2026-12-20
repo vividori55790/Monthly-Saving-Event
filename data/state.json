@@ -617,6 +617,11 @@
      "name": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0RWN2bGFhQXRrOGZ0Q3VaWV9kak5rWDFJX2RMNnZnbnNSam1Db0V4ZUtLUkxWcFIya2tGVzgzT0VxREJ5ZHdKb0VpZ2M1VXNSQmdpbThuM2VfM0NKNlJMVdIBeEFVX3lxTE5hRm9LNHZZa0JZeVBjUGpMUm1OS0NIaDZRNlNNYWVSSkZzSWRLbEdEUFRueGwzNGFjNG5QUi12SklZMnFZTUVWQkpTRFBqU00xckRKV1FSV1N1OXMtU2MwQWZ3ZWNFU3k0Vkc0TmEwOUVHa3JSVEFsdA?oc=5",
      "direct": false
+    },
+    {
+     "name": "스포탈코리아",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTBQSFNUSGI4eFVhZjhIeV9SbHk2dzVWR0RwbVhiOGVyMlBtamxSZFQ3TDVWakxYVUxUb1RrVjNmdUI0RWRSU0s4ckNDM25JcURIcl82c0thZXp6QXpVcm9tZzFIVHhrR2ZzM0hIelY0enAyMU85MW1LcjhISlVTbEJR?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-18",
@@ -629,6 +634,6 @@
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-20T22:48:14.260482+09:00",
+ "last_news_at": "2026-12-21T06:35:48.717873+09:00",
  "llm_checked": []
 }
