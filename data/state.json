@@ -583,14 +583,18 @@
    "kind": "적립",
    "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인·50% 적립",
    "cap": "",
-   "period": "",
-   "ends": "",
+   "period": "12월 25일까지",
+   "ends": "2026-12-25",
    "tokens": [
+    "25일까지",
     "맞아",
     "연말",
     "추첨",
     "케이크",
-    "풍성한"
+    "크리스마스",
+    "파리바게뜨",
+    "풍성한",
+    "해피포인트"
    ],
    "sources": [
     {
@@ -622,6 +626,16 @@
      "name": "스포탈코리아",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTBQSFNUSGI4eFVhZjhIeV9SbHk2dzVWR0RwbVhiOGVyMlBtamxSZFQ3TDVWakxYVUxUb1RrVjNmdUI0RWRSU0s4ckNDM25JcURIcl82c0thZXp6QXpVcm9tZzFIVHhrR2ZzM0hIelY0enAyMU85MW1LcjhISlVTbEJR?oc=5",
      "direct": false
+    },
+    {
+     "name": "뉴스1 on MSN",
+     "url": "https://www.msn.com/ko-kr/news/news/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EB%A7%9E%EC%95%84-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B5%9C%EB%8C%80-40-%ED%95%A0%EC%9D%B8-50-%EC%A0%81%EB%A6%BD/ar-AA2jPdHi",
+     "direct": true
+    },
+    {
+     "name": "와우투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLUkzckU5SjNGQllPTnhiV19UX2Zzem93VDEybmxoX280WFF1ekptalVEVWNGTTVTeW1jZWZaWHYtaWtFdmltbmN5Tk1qdDBmcTdBZGZ3?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-18",
@@ -631,21 +645,9 @@
   }
  ],
  "last_period": "",
- "failing_since": {
-  "Google 뉴스": "2026-12-22T00:56:46.305057+09:00",
-  "뽐뿌 재테크포럼": "2026-12-22T00:56:46.305057+09:00",
-  "뽐뿌 쿠폰": "2026-12-22T00:56:46.305057+09:00",
-  "뽐뿌 게시판": "2026-12-22T00:56:46.305057+09:00",
-  "루리웹 핫딜": "2026-12-22T00:56:46.305057+09:00"
- },
- "last_try": {
-  "Google 뉴스": "2026-12-22T00:56:46.305057+09:00",
-  "뽐뿌 재테크포럼": "2026-12-22T00:56:46.305057+09:00",
-  "뽐뿌 쿠폰": "2026-12-22T00:56:46.305057+09:00",
-  "뽐뿌 게시판": "2026-12-22T00:56:46.305057+09:00",
-  "루리웹 핫딜": "2026-12-22T00:56:46.305057+09:00"
- },
+ "failing_since": {},
+ "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-22T00:56:46.305057+09:00",
+ "last_news_at": "2026-12-22T07:50:13.762974+09:00",
  "llm_checked": []
 }
