@@ -636,6 +636,11 @@
      "name": "와우투데이",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLUkzckU5SjNGQllPTnhiV19UX2Zzem93VDEybmxoX280WFF1ekptalVEVWNGTTVTeW1jZWZaWHYtaWtFdmltbmN5Tk1qdDBmcTdBZGZ3?oc=5",
      "direct": false
+    },
+    {
+     "name": "스포탈코리아",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXZMdnRhS2ZFbWE1YkRvTWJKV1B0MEZMZjNlLXI5eGdqaHpsU3lGejdqUm1oSzhydTlOZV9zdzVUV0ozbHBMZnRENTB6c1lFRG5Sb1Y5czVWTUFIWVM2TUFGaGF0LUY5ZjQ4VGdlXzE5amZvVU9XN2VzUGxEVW82d2V3?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-18",
@@ -645,13 +650,9 @@
   }
  ],
  "last_period": "",
- "failing_since": {
-  "Bing 뉴스": "2026-12-22T19:48:32.532093+09:00"
- },
- "last_try": {
-  "Bing 뉴스": "2026-12-22T19:48:32.532093+09:00"
- },
+ "failing_since": {},
+ "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-22T19:48:32.532093+09:00",
+ "last_news_at": "2026-12-23T02:50:32.005035+09:00",
  "llm_checked": []
 }
