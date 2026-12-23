@@ -647,12 +647,56 @@
    "sent_on": "",
    "published": "2026-12-17T18:13:58+00:00",
    "lookup_done": false
+  },
+  {
+   "brand_group": "네이버페이",
+   "rate": 50.0,
+   "kind": "할인",
+   "title": "더벤티, 네이버페이 결제 시 ‘더벤티네 분식 세트’ 50% 할인",
+   "cap": "",
+   "period": "",
+   "ends": "",
+   "tokens": [
+    "qr",
+    "고객",
+    "대상",
+    "더벤티",
+    "더벤티네",
+    "분식",
+    "세트"
+   ],
+   "sources": [
+    {
+     "name": "cdnews.co.kr",
+     "url": "https://www.cdnews.co.kr/news/articleView.html?idxno=201653",
+     "direct": true
+    },
+    {
+     "name": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTTctei1OdFRvZjh2RWp2OVlWb1pNaE14djFIUW1KWWREWld6S2xkZFZ4cTJHZXlqVTAzN1RGM3V1ZV8tTk1zMGFzMER0OGVqRV85bVNMdW5xVmswZTduU3N0a2NWdw?oc=5",
+     "direct": false
+    },
+    {
+     "name": "BBS불교방송",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTTlRWVhUMTlwajh0RzFXQUJRZ0EybER2U1VIV1ZpUVFmNG5ZYkhqUHJaMU9nSjcyQnBCY0NlRXV4VG9qTFpBTTlvWGd1aEN1TmVCS1dDNDN3bElScE1zNEZkdjRYSDVKbXhF?oc=5",
+     "direct": false
+    },
+    {
+     "name": "통신일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ST0Jkclg3SmlCekVvY3hReEJGSDdjOG91Y09oR0oyYnFlTWZKUWw2cUxJREV5WGRqTFFPNnFfUkExaUZLbW9jVmtTbVhwVHRnZjEwQVpEdDhlRm1Pb1VNN05pX1NXNjN1Zmc?oc=5",
+     "direct": false
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "sent_on": "",
+   "published": "2026-12-22T11:39:00+00:00",
+   "lookup_done": false
   }
  ],
  "last_period": "",
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-23T02:50:32.005035+09:00",
+ "last_news_at": "2026-12-23T11:57:18.063531+09:00",
  "llm_checked": []
 }
