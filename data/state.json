@@ -586,9 +586,13 @@
    "period": "12월 25일까지",
    "ends": "2026-12-25",
    "tokens": [
+    "1만5천원",
     "25일까지",
+    "day",
     "맞아",
+    "앱테크",
     "연말",
+    "총정리",
     "추첨",
     "케이크",
     "크리스마스",
@@ -641,6 +645,11 @@
      "name": "스포탈코리아",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXZMdnRhS2ZFbWE1YkRvTWJKV1B0MEZMZjNlLXI5eGdqaHpsU3lGejdqUm1oSzhydTlOZV9zdzVUV0ozbHBMZnRENTB6c1lFRG5Sb1Y5czVWTUFIWVM2TUFGaGF0LUY5ZjQ4VGdlXzE5amZvVU9XN2VzUGxEVW82d2V3?oc=5",
      "direct": false
+    },
+    {
+     "name": "티스토리",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKT3dKUUVHZXo2cWhLeFd0dkZrTWlOWTlnWTVleWwtRTR1bW5wU056SmVoa0hmWmtzTXJRMHZmN21OcnRKYjZQMQ?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-18",
@@ -654,16 +663,19 @@
    "kind": "할인",
    "title": "더벤티, 네이버페이 결제 시 ‘더벤티네 분식 세트’ 50% 할인",
    "cap": "",
-   "period": "",
-   "ends": "",
+   "period": "12월 30일까지",
+   "ends": "2026-12-30",
    "tokens": [
     "qr",
     "고객",
+    "네이버페이와",
     "대상",
     "더벤티",
     "더벤티네",
+    "반값",
     "분식",
-    "세트"
+    "세트",
+    "제휴"
    ],
    "sources": [
     {
@@ -685,11 +697,51 @@
      "name": "통신일보",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ST0Jkclg3SmlCekVvY3hReEJGSDdjOG91Y09oR0oyYnFlTWZKUWw2cUxJREV5WGRqTFFPNnFfUkExaUZLbW9jVmtTbVhwVHRnZjEwQVpEdDhlRm1Pb1VNN05pX1NXNjN1Zmc?oc=5",
      "direct": false
+    },
+    {
+     "name": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=791824",
+     "direct": true
+    },
+    {
+     "name": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bGVUWW40TzY4d0hoWXRYTzRvM3JWekZqZ0pHdFl4R25iVkZUVVdkaVR3akstNUQtOXFXTEZBWWtnaE5kQWNYeE9McFJLZ2ZzWVlzdElKMGloUXhrWWpwd21oejg?oc=5",
+     "direct": false
+    },
+    {
+     "name": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByLVlUUmUxZ0ktaklNd3hrdGhWSTlrVjJmTzZLaEd2a291SnJyMXQ5UDROMmd6YUdrUEtfVXJtVV9XcUN4QjdlbUY1NEhXU2ZwLUxUNVAzbnpETFhJNldzNXQ5X3VmQ3Y0V2fSAW5BVV95cUxPbFFfZWFCQWZqNExHSVEyYV9vR1A3aG4xYmd2bHNaUDBwQmVWZ0Y1enAwMTgycC1UY3hnT3FVSmNXVFEyTEU1dUhoc3h3dTNYU3lFODcwQjlTRzUyTVV0OF9OZmZOYVVGR1ZHY2Q4dw?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-23",
    "sent_on": "",
    "published": "2026-12-22T11:39:00+00:00",
+   "lookup_done": false
+  },
+  {
+   "brand_group": "네이버페이",
+   "rate": 50.0,
+   "kind": "적립",
+   "title": "[뚜레쥬르] 네이버페이 3만원 이상 결제시 15000원 페이백 (12/24~25)",
+   "cap": "",
+   "period": "12/24~25",
+   "ends": "2026-12-25",
+   "tokens": [
+    "뚜레쥬르",
+    "이상",
+    "페이백"
+   ],
+   "sources": [
+    {
+     "name": "루리웹 핫딜",
+     "url": "https://bbs.ruliweb.com/market/board/1020/read/110136",
+     "direct": true
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "sent_on": "",
+   "published": "2026-12-23T14:34:16+09:00",
    "lookup_done": false
   }
  ],
@@ -697,6 +749,6 @@
  "failing_since": {},
  "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-23T11:57:18.063531+09:00",
+ "last_news_at": "2026-12-23T18:35:21.001823+09:00",
  "llm_checked": []
 }
