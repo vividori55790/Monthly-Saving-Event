@@ -634,6 +634,7 @@
    "period": "12월 30일까지",
    "ends": "2026-12-30",
    "tokens": [
+    "30일까지",
     "qr",
     "고객",
     "네이버페이로",
@@ -692,6 +693,31 @@
      "name": "데일리안",
      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYXhiMFdVWnI2YTN6dDZ5VnoyUVhTcEc0YUZrRFptRXU3MjhFTTl4QXRIM0hSaEcwY2RuZVV6YkRjYVFKWV9sbTBDUDBzYnZzVG9rWUxyM3o1R2U3Zm1JTU9BdXA0YUhoMEV2VXJ0VUN3SEQ3WUt4dVRWYWx5U0ZaRVR1ZzdVb2FuU2d5NXVYcFAweE96NWNZZkVCMlBBLVlBWXd3bG5rbXRHYVF6OWhHT1ZqWWo4akdtMThNWUY3aDExWmItZGtnNWFaWDY3aVBEX3V4UENJRVpsZTlST2V2cTZmdEl5di1kc21UaVVjclQzTlFJak5OWGdqSHU0dVVROWNHbXFSX0RfTW9yN1Jrb0F6WEZRU3M?oc=5",
      "direct": false
+    },
+    {
+     "name": "컨슈머타임스",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=733348",
+     "direct": true
+    },
+    {
+     "name": "스마트경제",
+     "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=134576",
+     "direct": true
+    },
+    {
+     "name": "데일리안",
+     "url": "https://www.dailian.co.kr/news/view/1731487/%EB%8D%94%EB%B2%A4%ED%8B%B0-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EA%B2%B0%EC%A0%9C%EC%8B%9C-%EB%B6%84%EC%8B%9D-%EC%84%B8%ED%8A%B8-2026",
+     "direct": true
+    },
+    {
+     "name": "스마트경제",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWXlERU1DLTQ5NnJqeXZzUUNtNlNpUzlTSXh2QXZGRmthWjFzMFc2Zjh2a3VDdDlGSjVUZzVfUEI5YWxFd3RUMzNqajhUTDhTOHhBQUtqUERLemJEbWFpYlNMVnJEZlBfTjBDSF9GY3U?oc=5",
+     "direct": false
+    },
+    {
+     "name": "컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NRHRrNnBSYm9mMTNHX21DbTNmSlpZMmF4WENkMzg5Wm9QRE1uRWtwNjVmTkNqZzlYLWJNX2x2Zlo0WDljdm16VDBrZUtvZGhKa1dwMGR6ci1jbVd4LWFVSWNxN0h0U2Mwa3c?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-23",
@@ -726,9 +752,13 @@
   }
  ],
  "last_period": "",
- "failing_since": {},
- "last_try": {},
+ "failing_since": {
+  "루리웹 핫딜": "2026-12-24T17:56:28.417195+09:00"
+ },
+ "last_try": {
+  "루리웹 핫딜": "2026-12-24T17:56:28.417195+09:00"
+ },
  "alerted_on": "",
- "last_news_at": "2026-12-24T11:15:49.539233+09:00",
+ "last_news_at": "2026-12-24T17:56:28.417195+09:00",
  "llm_checked": []
 }
