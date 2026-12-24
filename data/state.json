@@ -687,6 +687,11 @@
      "name": "루리웹 핫딜",
      "url": "https://bbs.ruliweb.com/market/board/1020/read/110150",
      "direct": true
+    },
+    {
+     "name": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYXhiMFdVWnI2YTN6dDZ5VnoyUVhTcEc0YUZrRFptRXU3MjhFTTl4QXRIM0hSaEcwY2RuZVV6YkRjYVFKWV9sbTBDUDBzYnZzVG9rWUxyM3o1R2U3Zm1JTU9BdXA0YUhoMEV2VXJ0VUN3SEQ3WUt4dVRWYWx5U0ZaRVR1ZzdVb2FuU2d5NXVYcFAweE96NWNZZkVCMlBBLVlBWXd3bG5rbXRHYVF6OWhHT1ZqWWo4akdtMThNWUY3aDExWmItZGtnNWFaWDY3aVBEX3V4UENJRVpsZTlST2V2cTZmdEl5di1kc21UaVVjclQzTlFJak5OWGdqSHU0dVVROWNHbXFSX0RfTW9yN1Jrb0F6WEZRU3M?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-23",
@@ -721,19 +726,9 @@
   }
  ],
  "last_period": "",
- "failing_since": {
-  "뽐뿌 재테크포럼": "2026-12-24T06:49:36.921049+09:00",
-  "뽐뿌 쿠폰": "2026-12-24T06:49:36.921049+09:00",
-  "뽐뿌 게시판": "2026-12-24T06:49:36.921049+09:00",
-  "루리웹 핫딜": "2026-12-24T06:49:36.921049+09:00"
- },
- "last_try": {
-  "뽐뿌 재테크포럼": "2026-12-24T06:49:36.921049+09:00",
-  "뽐뿌 쿠폰": "2026-12-24T06:49:36.921049+09:00",
-  "뽐뿌 게시판": "2026-12-24T06:49:36.921049+09:00",
-  "루리웹 핫딜": "2026-12-24T06:49:36.921049+09:00"
- },
+ "failing_since": {},
+ "last_try": {},
  "alerted_on": "",
- "last_news_at": "2026-12-24T01:52:29.833906+09:00",
+ "last_news_at": "2026-12-24T11:15:49.539233+09:00",
  "llm_checked": []
 }
