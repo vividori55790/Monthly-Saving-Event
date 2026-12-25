@@ -636,6 +636,7 @@
    "tokens": [
     "30일까지",
     "qr",
+    "결제하면",
     "고객",
     "네이버페이로",
     "네이버페이와",
@@ -646,7 +647,8 @@
     "분식",
     "분식세트",
     "세트",
-    "제휴"
+    "제휴",
+    "할인해드려요"
    ],
    "sources": [
     {
@@ -723,6 +725,11 @@
      "name": "스마트경제",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZWG9adEUzYzFJWktHOFVvV05Vd01FaGk2dDJiSzh6c1RLcUlkWTIxTlZHYkRCS3BjUTBwaDhEMXZXRnlKNl9kbnd4SHFqdEFRVFk5UWt2MDVCZEpWV3lreFJxMVFrUmpGbG00dkZkaw?oc=5",
      "direct": false
+    },
+    {
+     "name": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBEb0tVdFYtd3NydXNaRDZzRi1WTEM2UEVDUk5Zak5JMko0Yk93T2NsamZMMVlyR3JXdVNEN1JwbE5xQQ?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-23",
@@ -761,9 +768,9 @@
   "루리웹 핫딜": "2026-12-24T17:56:28.417195+09:00"
  },
  "last_try": {
-  "루리웹 핫딜": "2026-12-25T10:31:51.670133+09:00"
+  "루리웹 핫딜": "2026-12-25T17:00:00.080094+09:00"
  },
  "alerted_on": "",
- "last_news_at": "2026-12-25T10:31:51.670133+09:00",
+ "last_news_at": "2026-12-25T17:00:00.080094+09:00",
  "llm_checked": []
 }
