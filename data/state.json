@@ -548,86 +548,6 @@
   {
    "brand_group": "네이버페이",
    "rate": 50.0,
-   "kind": "적립",
-   "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인·50% 적립",
-   "cap": "",
-   "period": "12월 25일까지",
-   "ends": "2026-12-25",
-   "tokens": [
-    "1만5천원",
-    "25일까지",
-    "day",
-    "맞아",
-    "앱테크",
-    "연말",
-    "총정리",
-    "추첨",
-    "케이크",
-    "크리스마스",
-    "파리바게뜨",
-    "풍성한",
-    "해피포인트"
-   ],
-   "sources": [
-    {
-     "name": "뉴스1 on MSN",
-     "url": "https://www.msn.com/ko-kr/news/other/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EB%A7%9E%EC%95%84-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B5%9C%EB%8C%80-40-%ED%95%A0%EC%9D%B8-50-%EC%A0%81%EB%A6%BD/ar-AA2jPdHi",
-     "direct": true
-    },
-    {
-     "name": "뉴스1",
-     "url": "https://www.news1.kr/it-science/internet-platform/6391385",
-     "direct": true
-    },
-    {
-     "name": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZmotOERRX0R1MW1zT2NwZ3NaNmQxMDNQVlc1dW5FUW1EUjh3UmVoYXVwX3dUMXNPNjFyOFdXS3RqbUR6Y0RwWUIzQ2lxX29FWG1CdmdpLWpXaUJzNHNtWUN5NG5WUDNZ?oc=5",
-     "direct": false
-    },
-    {
-     "name": "파이낸셜뉴스",
-     "url": "https://www.fnnews.com/news/202612191002229582",
-     "direct": true
-    },
-    {
-     "name": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0RWN2bGFhQXRrOGZ0Q3VaWV9kak5rWDFJX2RMNnZnbnNSam1Db0V4ZUtLUkxWcFIya2tGVzgzT0VxREJ5ZHdKb0VpZ2M1VXNSQmdpbThuM2VfM0NKNlJMVdIBeEFVX3lxTE5hRm9LNHZZa0JZeVBjUGpMUm1OS0NIaDZRNlNNYWVSSkZzSWRLbEdEUFRueGwzNGFjNG5QUi12SklZMnFZTUVWQkpTRFBqU00xckRKV1FSV1N1OXMtU2MwQWZ3ZWNFU3k0Vkc0TmEwOUVHa3JSVEFsdA?oc=5",
-     "direct": false
-    },
-    {
-     "name": "스포탈코리아",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTBQSFNUSGI4eFVhZjhIeV9SbHk2dzVWR0RwbVhiOGVyMlBtamxSZFQ3TDVWakxYVUxUb1RrVjNmdUI0RWRSU0s4ckNDM25JcURIcl82c0thZXp6QXpVcm9tZzFIVHhrR2ZzM0hIelY0enAyMU85MW1LcjhISlVTbEJR?oc=5",
-     "direct": false
-    },
-    {
-     "name": "뉴스1 on MSN",
-     "url": "https://www.msn.com/ko-kr/news/news/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EB%A7%9E%EC%95%84-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B5%9C%EB%8C%80-40-%ED%95%A0%EC%9D%B8-50-%EC%A0%81%EB%A6%BD/ar-AA2jPdHi",
-     "direct": true
-    },
-    {
-     "name": "와우투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLUkzckU5SjNGQllPTnhiV19UX2Zzem93VDEybmxoX280WFF1ekptalVEVWNGTTVTeW1jZWZaWHYtaWtFdmltbmN5Tk1qdDBmcTdBZGZ3?oc=5",
-     "direct": false
-    },
-    {
-     "name": "스포탈코리아",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXZMdnRhS2ZFbWE1YkRvTWJKV1B0MEZMZjNlLXI5eGdqaHpsU3lGejdqUm1oSzhydTlOZV9zdzVUV0ozbHBMZnRENTB6c1lFRG5Sb1Y5czVWTUFIWVM2TUFGaGF0LUY5ZjQ4VGdlXzE5amZvVU9XN2VzUGxEVW82d2V3?oc=5",
-     "direct": false
-    },
-    {
-     "name": "티스토리",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKT3dKUUVHZXo2cWhLeFd0dkZrTWlOWTlnWTVleWwtRTR1bW5wU056SmVoa0hmWmtzTXJRMHZmN21OcnRKYjZQMQ?oc=5",
-     "direct": false
-    }
-   ],
-   "first_seen": "2026-12-18",
-   "sent_on": "",
-   "published": "2026-12-17T18:13:58+00:00",
-   "lookup_done": false
-  },
-  {
-   "brand_group": "네이버페이",
-   "rate": 50.0,
    "kind": "할인",
    "title": "더벤티, 네이버페이 결제 시 ‘더벤티네 분식 세트’ 50% 할인",
    "cap": "",
@@ -738,28 +658,37 @@
    "lookup_done": false
   },
   {
-   "brand_group": "네이버페이",
-   "rate": 50.0,
-   "kind": "적립",
-   "title": "[뚜레쥬르] 네이버페이 3만원 이상 결제시 15000원 페이백 (12/24~25)",
+   "brand_group": "편의점",
+   "rate": 72.0,
+   "kind": "할인",
+   "title": "이마트·편의점 연말 홈파티 할인…와인 최대 72% 받는 마감일과 결제 조건",
    "cap": "",
-   "period": "12/24~25",
-   "ends": "2026-12-25",
+   "period": "12월 30일까지",
+   "ends": "2026-12-30",
    "tokens": [
-    "뚜레쥬르",
-    "이상",
-    "페이백"
+    "마감일과",
+    "받는",
+    "연말",
+    "와인",
+    "이마트",
+    "조건",
+    "홈파티"
    ],
    "sources": [
     {
-     "name": "루리웹 핫딜",
-     "url": "https://bbs.ruliweb.com/market/board/1020/read/110136",
+     "name": "diarypoint.com",
+     "url": "https://www.diarypoint.com/news/articleView.html?idxno=8641",
      "direct": true
+    },
+    {
+     "name": "https://www.diarypoint.com/",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dHl3QzZULVNFaG1TajZEeEliYUF5R2RwMmlFV1o0bGQxMnM2M0VRNVcwVzhBandLeXlENktNOGRhSGFDbWNBc29pQ1RzRWdmWUwxWEQ4ZFdtTzdnQmI3WXlYZ3lfRnBhQjI4?oc=5",
+     "direct": false
     }
    ],
-   "first_seen": "2026-12-23",
+   "first_seen": "2026-12-26",
    "sent_on": "",
-   "published": "2026-12-23T14:34:16+09:00",
+   "published": "2026-12-25T07:08:00+00:00",
    "lookup_done": false
   }
  ],
@@ -768,9 +697,9 @@
   "루리웹 핫딜": "2026-12-24T17:56:28.417195+09:00"
  },
  "last_try": {
-  "루리웹 핫딜": "2026-12-25T17:00:00.080094+09:00"
+  "루리웹 핫딜": "2026-12-26T00:35:52.505287+09:00"
  },
- "alerted_on": "",
- "last_news_at": "2026-12-25T17:00:00.080094+09:00",
+ "alerted_on": "2026-12-26",
+ "last_news_at": "2026-12-26T00:35:52.505287+09:00",
  "llm_checked": []
 }
