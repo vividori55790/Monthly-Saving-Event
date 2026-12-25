@@ -718,6 +718,11 @@
      "name": "컨슈머타임스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NRHRrNnBSYm9mMTNHX21DbTNmSlpZMmF4WENkMzg5Wm9QRE1uRWtwNjVmTkNqZzlYLWJNX2x2Zlo0WDljdm16VDBrZUtvZGhKa1dwMGR6ci1jbVd4LWFVSWNxN0h0U2Mwa3c?oc=5",
      "direct": false
+    },
+    {
+     "name": "스마트경제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZWG9adEUzYzFJWktHOFVvV05Vd01FaGk2dDJiSzh6c1RLcUlkWTIxTlZHYkRCS3BjUTBwaDhEMXZXRnlKNl9kbnd4SHFqdEFRVFk5UWt2MDVCZEpWV3lreFJxMVFrUmpGbG00dkZkaw?oc=5",
+     "direct": false
     }
    ],
    "first_seen": "2026-12-23",
@@ -756,9 +761,9 @@
   "루리웹 핫딜": "2026-12-24T17:56:28.417195+09:00"
  },
  "last_try": {
-  "루리웹 핫딜": "2026-12-25T01:08:42.562144+09:00"
+  "루리웹 핫딜": "2026-12-25T10:31:51.670133+09:00"
  },
  "alerted_on": "",
- "last_news_at": "2026-12-25T01:08:42.562144+09:00",
+ "last_news_at": "2026-12-25T10:31:51.670133+09:00",
  "llm_checked": []
 }
